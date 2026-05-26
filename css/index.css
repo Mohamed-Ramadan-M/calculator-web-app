@@ -1,0 +1,202 @@
+:root {
+
+    /* Backgrounds */
+
+    --main_background: hsl(222, 26%, 31%);
+    --toggleBackground_keypadBackground: hsl(223, 31%, 20%);
+    --screenBackground: hsl(224, 36%, 15%);
+
+    /* Keys */
+    --keyBackground1: hsl(225, 21%, 49%);
+    --keyShadow1: hsl(224, 28%, 35%);
+
+    --keyBackground_toggle: hsl(6, 63%, 50%);
+    --keyShadow2: hsl(6, 70%, 34%);
+
+    --keyBackground2: hsl(0, 0%, 90%);
+    --keyShadow3: hsl(28, 16%, 65%);
+
+    /* Text */
+
+    --text_Navy: hsl(221, 14%, 31%);
+    --text_White: hsl(0, 100%, 100%);
+
+    /*! Theme 2 */
+    /* Backgrounds */
+
+    --theme2_mainBackground: hsl(0, 0%, 90%);
+    --theme2_toggleBackground_keypadBackground: hsl(0, 5%, 81%);
+    --theme2_screenBackground: hsl(0, 0%, 93%);
+
+    /* Keys */
+
+    --theme2_keyBackground: hsl(185, 42%, 37%);
+    --theme2_keyShadow: hsl(185, 58%, 25%);
+
+    --theme2_keyBackground_toggle: hsl(25, 98%, 40%);
+    --theme2_keyShadow: hsl(25, 99%, 27%);
+
+    --theme2_keyBackground: hsl(0, 0%, 90%);
+    --theme2_keyShadow: hsl(35, 11%, 61%);
+
+    /* Text */
+
+    --theme2_text_Gray: hsl(60, 10%, 19%);
+    --theme2_text_White: hsl(0, 100%, 100%);
+
+    /*! Theme 3 */
+    /* Backgrounds */
+
+    --theme3_mainBackground: hsl(268, 75%, 9%);
+    --theme3_toggleBackground_keypadBackground_screenBackground: hsl(268, 71%, 12%);
+
+    /* Keys */
+
+    --theme3_keyBackground: hsl(281, 89%, 26%);
+    --theme3_keyShadow: hsl(285, 91%, 52%);
+
+    --theme3_keyBackground_toggle: hsl(176, 100%, 44%);
+    --theme3_keyShadow: hsl(177, 92%, 70%);
+
+    --theme3_keyBackground: hsl(268, 47%, 21%);
+    --theme3_keyShadow: hsl(290, 70%, 36%);
+
+    /* Text */
+
+    --theme3_text_Yellow: hsl(52, 100%, 62%);
+    --theme3_text_Blue: hsl(198, 20%, 13%);
+    --theme3_text_White: hsl(0, 100%, 100%)
+}
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--main_background);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    /* align-items: center; */
+}
+
+.container {
+    width: 30%;
+    margin-top: 30px;
+
+
+}
+
+.container .title {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    color: var(--text_White);
+}
+
+.container .title .theme {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    /* font-size: 0.8rem; */
+
+}
+
+.container .title .theme p {
+    padding: 0px 0px 4px;
+
+}
+
+.container .title .theme .theme-toggle {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 8px;
+}
+
+.container .title .theme .theme-toggle .bigCircle {
+    padding: 5px 12px;
+    background-color: var(--screenBackground);
+    border-radius: 20px;
+
+
+}
+
+.container .title .theme .theme-toggle .smallCircle {
+    padding: 1px 8px;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    position: relative;
+    left: -7px;
+    background-color: brown;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container .output {
+    width: 100%;
+    background-color: var(--toggleBackground_keypadBackground);
+    color: var(--text_White);
+    height: 80px;
+    border-radius: 10px;
+    margin: 30px 0px;
+    text-align: right;
+    padding: 25px;
+    font-size: 24pt;
+    overflow: hidden;
+}
+
+.container .input {
+    width: 100%;
+    background-color: var(--toggleBackground_keypadBackground);
+    color: var(--text_White);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.container .input button {
+    width: 20%;
+    padding: 10px;
+    height: 60px;
+    background-color: var(--keyBackground2);
+    color: var(--text_White);
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 4px var(--keyShadow3);
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--text_Navy);
+    font-weight: 700;
+    margin: 5px;
+}
+
+.container .input #first button:last-child {
+    background-color: var(--keyBackground1);
+    color: var(--text_White);
+    box-shadow: 0px 4px var(--keyShadow1);
+    font-size: 24px;
+    padding: 0px;
+}
+
+.container .input #fifth button {
+    width: 45%;
+    height: 60px;
+    color: var(--text_White);
+}
+
+.container .input #fifth button:first-child {
+    background-color: var(--keyBackground1);
+    box-shadow: 0px 4px var(--keyShadow1);
+}
+
+.container .input #fifth button:last-child {
+    background-color: var(--keyBackground_toggle);
+    box-shadow: 0px 4px var(--keyShadow2);
+}
